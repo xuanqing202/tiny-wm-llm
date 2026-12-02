@@ -1,0 +1,37 @@
+D:\py311\Lib\site-packages\transformers\modeling_utils.py:5107: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  _ = torch.empty(int(byte_count // 2), dtype=torch.float16, device=device, requires_grad=False)
+
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/434 [00:00<03:14,  2.22it/s]
+Loading weights:   3%|▎         | 14/434 [00:00<00:12, 32.89it/s]
+Loading weights:   6%|▋         | 28/434 [00:00<00:06, 59.08it/s]
+Loading weights:   9%|▉         | 41/434 [00:00<00:05, 75.84it/s]
+Loading weights:  15%|█▍        | 63/434 [00:00<00:03, 104.49it/s]
+Loading weights:  18%|█▊        | 77/434 [00:01<00:03, 106.37it/s]
+Loading weights:  23%|██▎       | 99/434 [00:01<00:02, 125.20it/s]
+Loading weights:  27%|██▋       | 117/434 [00:01<00:02, 138.16it/s]
+Loading weights:  31%|███▏      | 136/434 [00:01<00:02, 145.69it/s]
+Loading weights:  35%|███▌      | 153/434 [00:01<00:01, 151.04it/s]
+Loading weights:  40%|███▉      | 172/434 [00:01<00:01, 160.86it/s]
+Loading weights:  45%|████▍     | 195/434 [00:01<00:01, 177.64it/s]
+Loading weights:  49%|████▉     | 214/434 [00:01<00:01, 159.55it/s]
+Loading weights:  53%|█████▎    | 231/434 [00:01<00:01, 156.96it/s]
+Loading weights:  57%|█████▋    | 248/434 [00:02<00:01, 148.56it/s]
+Loading weights:  61%|██████    | 264/434 [00:02<00:01, 149.65it/s]
+Loading weights:  65%|██████▍   | 280/434 [00:02<00:01, 126.83it/s]
+Loading weights:  68%|██████▊   | 294/434 [00:02<00:01, 109.89it/s]
+Loading weights:  71%|███████   | 306/434 [00:02<00:01, 91.48it/s] 
+Loading weights:  73%|███████▎  | 317/434 [00:02<00:01, 84.68it/s]
+Loading weights:  76%|███████▌  | 328/434 [00:03<00:01, 86.86it/s]
+Loading weights:  81%|████████  | 351/434 [00:03<00:00, 115.91it/s]
+Loading weights:  84%|████████▍ | 364/434 [00:03<00:00, 115.79it/s]
+Loading weights:  87%|████████▋ | 377/434 [00:03<00:00, 110.24it/s]
+Loading weights:  90%|████████▉ | 389/434 [00:03<00:00, 110.36it/s]
+Loading weights:  95%|█████████▍| 411/434 [00:03<00:00, 132.84it/s]
+Loading weights:  98%|█████████▊| 425/434 [00:03<00:00, 124.46it/s]
+Loading weights: 100%|██████████| 434/434 [00:03<00:00, 116.16it/s]
+llm_only {'success': 0.5, 'llm_calls_per_task': 1.0, 'verifier_calls_per_task': 1.0, 'seconds': 170.6}
+wm_only {'success': 0.917, 'llm_calls_per_task': 0.0, 'verifier_calls_per_task': 1.17, 'seconds': 0.0}
+llm_then_wm {'success': 0.917, 'llm_calls_per_task': 1.0, 'verifier_calls_per_task': 1.67, 'seconds': 172.5}
+saved C:\Users\1\Documents\Codex\rsi-harness\out\pipeline.json
+[W1202 16:29:53.000000000 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator ())
