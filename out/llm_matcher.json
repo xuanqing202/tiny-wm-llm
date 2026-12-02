@@ -1,0 +1,427 @@
+{
+ "n": 60,
+ "llm_top1": 0.167,
+ "random_top1": 0.125,
+ "details": [
+  {
+   "seed": 0,
+   "bug": "missing_return",
+   "pick": 7,
+   "hit": false,
+   "raw": "7\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 4,
+   "bug": "wrong_mod",
+   "pick": 2,
+   "hit": false,
+   "raw": "2\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 8,
+   "bug": "missing_init",
+   "pick": 7,
+   "hit": false,
+   "raw": "7\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 12,
+   "bug": "missing_return",
+   "pick": 0,
+   "hit": false,
+   "raw": "0\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 16,
+   "bug": "wrong_mod",
+   "pick": 2,
+   "hit": true,
+   "raw": "2\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 20,
+   "bug": "missing_init",
+   "pick": 7,
+   "hit": false,
+   "raw": "7\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 24,
+   "bug": "missing_return",
+   "pick": 6,
+   "hit": false,
+   "raw": "6\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 28,
+   "bug": "wrong_mod",
+   "pick": 2,
+   "hit": true,
+   "raw": "2\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 32,
+   "bug": "missing_init",
+   "pick": 1,
+   "hit": true,
+   "raw": "1\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 36,
+   "bug": "missing_return",
+   "pick": 1,
+   "hit": false,
+   "raw": "1\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 40,
+   "bug": "wrong_mod",
+   "pick": 3,
+   "hit": false,
+   "raw": "3\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 44,
+   "bug": "missing_init",
+   "pick": 2,
+   "hit": false,
+   "raw": "2\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 48,
+   "bug": "missing_return",
+   "pick": 7,
+   "hit": true,
+   "raw": "7\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 52,
+   "bug": "wrong_mod",
+   "pick": 2,
+   "hit": true,
+   "raw": "2\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 56,
+   "bug": "missing_init",
+   "pick": 7,
+   "hit": false,
+   "raw": "7。"
+  },
+  {
+   "seed": 60,
+   "bug": "missing_return",
+   "pick": 7,
+   "hit": false,
+   "raw": "7\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 64,
+   "bug": "wrong_mod",
+   "pick": 3,
+   "hit": false,
+   "raw": "3\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 68,
+   "bug": "missing_init",
+   "pick": 1,
+   "hit": false,
+   "raw": "1\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 72,
+   "bug": "missing_return",
+   "pick": 7,
+   "hit": false,
+   "raw": "7\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 76,
+   "bug": "wrong_mod",
+   "pick": 3,
+   "hit": false,
+   "raw": "3\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 80,
+   "bug": "missing_init",
+   "pick": 6,
+   "hit": false,
+   "raw": "6\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 84,
+   "bug": "missing_return",
+   "pick": 2,
+   "hit": false,
+   "raw": "2\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 88,
+   "bug": "wrong_mod",
+   "pick": 7,
+   "hit": false,
+   "raw": "7。"
+  },
+  {
+   "seed": 92,
+   "bug": "missing_init",
+   "pick": 4,
+   "hit": true,
+   "raw": "4\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 96,
+   "bug": "missing_return",
+   "pick": 2,
+   "hit": false,
+   "raw": "2\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 100,
+   "bug": "wrong_mod",
+   "pick": 2,
+   "hit": false,
+   "raw": "2\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 104,
+   "bug": "missing_init",
+   "pick": 4,
+   "hit": false,
+   "raw": "4\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 108,
+   "bug": "missing_return",
+   "pick": 2,
+   "hit": false,
+   "raw": "2\n0"
+  },
+  {
+   "seed": 112,
+   "bug": "wrong_mod",
+   "pick": 3,
+   "hit": false,
+   "raw": "3\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 116,
+   "bug": "missing_init",
+   "pick": 7,
+   "hit": false,
+   "raw": "7\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 120,
+   "bug": "missing_return",
+   "pick": 6,
+   "hit": false,
+   "raw": "6\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 124,
+   "bug": "wrong_mod",
+   "pick": 6,
+   "hit": false,
+   "raw": "6\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 128,
+   "bug": "missing_init",
+   "pick": 0,
+   "hit": false,
+   "raw": "0\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 132,
+   "bug": "missing_return",
+   "pick": 1,
+   "hit": false,
+   "raw": "1\n0. 在函数末尾"
+  },
+  {
+   "seed": 136,
+   "bug": "wrong_mod",
+   "pick": 6,
+   "hit": false,
+   "raw": "6\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 140,
+   "bug": "missing_init",
+   "pick": 5,
+   "hit": false,
+   "raw": "5\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 144,
+   "bug": "missing_return",
+   "pick": 1,
+   "hit": false,
+   "raw": "1\n2"
+  },
+  {
+   "seed": 148,
+   "bug": "wrong_mod",
+   "pick": 2,
+   "hit": false,
+   "raw": "2\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 152,
+   "bug": "missing_init",
+   "pick": 3,
+   "hit": false,
+   "raw": "3\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 156,
+   "bug": "missing_return",
+   "pick": 1,
+   "hit": false,
+   "raw": "1\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 160,
+   "bug": "wrong_mod",
+   "pick": 6,
+   "hit": false,
+   "raw": "6\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 164,
+   "bug": "missing_init",
+   "pick": 3,
+   "hit": true,
+   "raw": "3\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 168,
+   "bug": "missing_return",
+   "pick": 1,
+   "hit": false,
+   "raw": "1\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 172,
+   "bug": "wrong_mod",
+   "pick": 3,
+   "hit": true,
+   "raw": "3\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 176,
+   "bug": "missing_init",
+   "pick": 0,
+   "hit": false,
+   "raw": "0\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 180,
+   "bug": "missing_return",
+   "pick": 1,
+   "hit": false,
+   "raw": "1\n2\n3\n4"
+  },
+  {
+   "seed": 184,
+   "bug": "wrong_mod",
+   "pick": 4,
+   "hit": false,
+   "raw": "4\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 188,
+   "bug": "missing_init",
+   "pick": 3,
+   "hit": true,
+   "raw": "3\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 192,
+   "bug": "missing_return",
+   "pick": 0,
+   "hit": false,
+   "raw": "0\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 196,
+   "bug": "wrong_mod",
+   "pick": 2,
+   "hit": false,
+   "raw": "2\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 200,
+   "bug": "missing_init",
+   "pick": 2,
+   "hit": true,
+   "raw": "2\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 204,
+   "bug": "missing_return",
+   "pick": 3,
+   "hit": false,
+   "raw": "3\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 208,
+   "bug": "wrong_mod",
+   "pick": 6,
+   "hit": false,
+   "raw": "6\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 212,
+   "bug": "missing_init",
+   "pick": 3,
+   "hit": false,
+   "raw": "3\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 216,
+   "bug": "missing_return",
+   "pick": 3,
+   "hit": false,
+   "raw": "3\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 220,
+   "bug": "wrong_mod",
+   "pick": 7,
+   "hit": false,
+   "raw": "7\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 224,
+   "bug": "missing_init",
+   "pick": 2,
+   "hit": false,
+   "raw": "2\n\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 228,
+   "bug": "missing_return",
+   "pick": 6,
+   "hit": false,
+   "raw": "6\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 232,
+   "bug": "wrong_mod",
+   "pick": 3,
+   "hit": false,
+   "raw": "3\n函数：\n```python\ndef"
+  },
+  {
+   "seed": 236,
+   "bug": "missing_init",
+   "pick": 3,
+   "hit": false,
+   "raw": "3\n函数：\n```python\ndef"
+  }
+ ]
+}

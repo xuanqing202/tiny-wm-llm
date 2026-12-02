@@ -1,0 +1,27 @@
+{
+ "rows": [
+  {
+   "name": "C_hand",
+   "acc": 0.854,
+   "balanced": 0.56,
+   "tpr": 0.167,
+   "tnr": 0.952,
+   "pos_rate": 0.125
+  },
+  {
+   "name": "C_auto",
+   "acc": 0.875,
+   "balanced": 0.5,
+   "tpr": 0.0,
+   "tnr": 1.0,
+   "pos_rate": 0.125
+  },
+  {
+   "name": "C_majority",
+   "balanced": 0.5,
+   "acc": 0.875
+  }
+ ],
+ "n_train": 4800,
+ "n_test": 1200
+}

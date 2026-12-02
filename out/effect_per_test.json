@@ -1,0 +1,19 @@
+{
+ "n_train_rows": 1440,
+ "unseen_per_test_acc": 1.0,
+ "unseen_majority": 0.9,
+ "unseen_balanced_acc": 1.0,
+ "unseen_tpr": 1.0,
+ "unseen_tnr": 1.0,
+ "pos_rate": 0.1,
+ "harness": {
+  "seen": {
+   "success": 1.0,
+   "calls": 1.0
+  },
+  "unseen": {
+   "success": 1.0,
+   "calls": 1.98
+  }
+ }
+}

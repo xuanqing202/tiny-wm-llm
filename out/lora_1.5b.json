@@ -1,0 +1,69 @@
+{
+ "model": "1.5b",
+ "4bit": false,
+ "zero_shot_acc": 0.1,
+ "finetuned_acc": 0.5,
+ "n_held": 10,
+ "samples": [
+  {
+   "desc": "所有字符向后挪一位",
+   "truth": "map1",
+   "pred": "map1",
+   "ok": true
+  },
+  {
+   "desc": "所有字符向后挪两位",
+   "truth": "map2",
+   "pred": "map2",
+   "ok": true
+  },
+  {
+   "desc": "所有字符向后挪三位",
+   "truth": "map3",
+   "pred": "map3",
+   "ok": true
+  },
+  {
+   "desc": "字符串前后颠倒",
+   "truth": "rev",
+   "pred": "rev",
+   "ok": true
+  },
+  {
+   "desc": "把第一个字符挪到末尾",
+   "truth": "rot1",
+   "pred": "reverse",
+   "ok": false
+  },
+  {
+   "desc": "把前两个字符挪到末尾",
+   "truth": "rot2",
+   "pred": "neg",
+   "ok": false
+  },
+  {
+   "desc": "把前三个字符挪到末尾",
+   "truth": "rot3",
+   "pred": "map3",
+   "ok": false
+  },
+  {
+   "desc": "自己拼自己",
+   "truth": "dup",
+   "pred": "id",
+   "ok": false
+  },
+  {
+   "desc": "字母表里对称替换",
+   "truth": "neg",
+   "pred": "id",
+   "ok": false
+  },
+  {
+   "desc": "不做任何修改",
+   "truth": "id",
+   "pred": "id",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "C": {
+  "rule_write": {
+   "success": 1.0,
+   "train_s": 0.204
+  },
+  "param_write": {
+   "success": 0.5,
+   "train_s": 0.255
+  }
+ },
+ "D": {
+  "rule_write": {
+   "success": 0.85,
+   "train_s": 0.306
+  },
+  "param_write": {
+   "success": 0.85,
+   "train_s": 0.339
+  }
+ }
+}

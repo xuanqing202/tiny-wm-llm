@@ -1,0 +1,90 @@
+{
+ "model": "1.5b",
+ "desc_acc": 0.5,
+ "desc_samples": [
+  {
+   "name": "map1",
+   "pred": "rot1",
+   "ok": false
+  },
+  {
+   "name": "map2",
+   "pred": "rot1",
+   "ok": false
+  },
+  {
+   "name": "map3",
+   "pred": "rot3",
+   "ok": false
+  },
+  {
+   "name": "rev",
+   "pred": "rev",
+   "ok": true
+  },
+  {
+   "name": "rot1",
+   "pred": "rot1",
+   "ok": true
+  },
+  {
+   "name": "rot2",
+   "pred": "rot1",
+   "ok": false
+  },
+  {
+   "name": "rot3",
+   "pred": "rot3",
+   "ok": true
+  },
+  {
+   "name": "dup",
+   "pred": "dup",
+   "ok": true
+  },
+  {
+   "name": "neg",
+   "pred": "rot1",
+   "ok": false
+  },
+  {
+   "name": "id",
+   "pred": "id",
+   "ok": true
+  }
+ ],
+ "code_exec_rate": 0.833,
+ "code_pass_rate": 0.0,
+ "code_samples": [
+  {
+   "case": "f",
+   "exec": false,
+   "pass": false
+  },
+  {
+   "case": "f",
+   "exec": true,
+   "pass": false
+  },
+  {
+   "case": "f",
+   "exec": true,
+   "pass": false
+  },
+  {
+   "case": "f",
+   "exec": true,
+   "pass": false
+  },
+  {
+   "case": "f",
+   "exec": true,
+   "pass": false
+  },
+  {
+   "case": "f",
+   "exec": true,
+   "pass": false
+  }
+ ]
+}

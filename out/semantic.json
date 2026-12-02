@@ -1,0 +1,10 @@
+{
+ "A_train_n": 2880,
+ "B_test_n": 1920,
+ "B_acc": 0.625,
+ "B_majority": 0.896,
+ "B_balanced": 0.614,
+ "B_tpr": 0.6,
+ "B_tnr": 0.628,
+ "B_pos_rate": 0.104
+}

@@ -1,0 +1,6 @@
+{
+ "layers_perturbed": 48,
+ "max_logit_diff_default_init": 0.0,
+ "max_logit_diff_random_init": 9.8046875,
+ "identity_at_birth": true
+}

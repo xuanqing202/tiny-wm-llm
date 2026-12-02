@@ -1,0 +1,8 @@
+{
+ "gen0_train_success": 0.894,
+ "baseline_on_B": 0.883,
+ "gen2_on_B": 1.0,
+ "calls_base": 1.98,
+ "calls_gen2": 1.12,
+ "rules_learned": 7
+}

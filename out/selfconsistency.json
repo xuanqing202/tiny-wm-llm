@@ -1,0 +1,18 @@
+{
+ "k=1": {
+  "success": 0.5,
+  "calls": 1.0,
+  "seconds": 167.5
+ },
+ "k=3": {
+  "success": 0.625,
+  "calls": 2.0,
+  "seconds": 403.7
+ },
+ "k=5": {
+  "success": 0.562,
+  "calls": 2.88,
+  "seconds": 705.0
+ },
+ "n_tasks": 16
+}

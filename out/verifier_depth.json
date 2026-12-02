@@ -1,0 +1,18 @@
+{
+ "k=1": {
+  "accepts": 184,
+  "true_success_rate": 1.0
+ },
+ "k=2": {
+  "accepts": 184,
+  "true_success_rate": 1.0
+ },
+ "k=3": {
+  "accepts": 184,
+  "true_success_rate": 1.0
+ },
+ "k=4": {
+  "accepts": 184,
+  "true_success_rate": 1.0
+ }
+}

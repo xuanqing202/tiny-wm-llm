@@ -1,0 +1,21 @@
+{
+ "llm_only": {
+  "success": 0.5,
+  "llm_calls_per_task": 1.0,
+  "verifier_calls_per_task": 1.0,
+  "seconds": 170.6
+ },
+ "wm_only": {
+  "success": 0.917,
+  "llm_calls_per_task": 0.0,
+  "verifier_calls_per_task": 1.17,
+  "seconds": 0.0
+ },
+ "llm_then_wm": {
+  "success": 0.917,
+  "llm_calls_per_task": 1.0,
+  "verifier_calls_per_task": 1.67,
+  "seconds": 172.5
+ },
+ "n_tasks": 24
+}

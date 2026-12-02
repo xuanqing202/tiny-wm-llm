@@ -1,0 +1,9 @@
+{
+ "model": "LTC",
+ "held_acc": 0.9,
+ "balanced_acc": 0.5,
+ "tpr": 0.0,
+ "tnr": 1.0,
+ "n_train": 480,
+ "n_held": 120
+}

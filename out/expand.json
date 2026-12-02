@@ -1,0 +1,68 @@
+{
+ "rows": [
+  {
+   "gen": 0,
+   "type": "-",
+   "success": 0.625,
+   "calls": 2.5,
+   "rules": 0
+  },
+  {
+   "gen": 1,
+   "type": "missing_return",
+   "success": 0.625,
+   "calls": 2.5,
+   "rules": 1
+  },
+  {
+   "gen": 2,
+   "type": "missing_aug",
+   "success": 0.625,
+   "calls": 2.38,
+   "rules": 2
+  },
+  {
+   "gen": 3,
+   "type": "init_one",
+   "success": 0.625,
+   "calls": 2.12,
+   "rules": 3
+  },
+  {
+   "gen": 4,
+   "type": "swap_branches",
+   "success": 0.625,
+   "calls": 2.12,
+   "rules": 4
+  },
+  {
+   "gen": 5,
+   "type": "wrong_compare",
+   "success": 0.625,
+   "calls": 2.12,
+   "rules": 5
+  },
+  {
+   "gen": 6,
+   "type": "missing_init",
+   "success": 0.75,
+   "calls": 1.75,
+   "rules": 6
+  },
+  {
+   "gen": 7,
+   "type": "extra_return",
+   "success": 0.875,
+   "calls": 1.38,
+   "rules": 7
+  },
+  {
+   "gen": 8,
+   "type": "wrong_aug_op",
+   "success": 1.0,
+   "calls": 1.0,
+   "rules": 8
+  }
+ ],
+ "eval_size": 240
+}

@@ -1,0 +1,11 @@
+{
+ "n_train_rows": 1860,
+ "held_acc": 1.0,
+ "held_majority": 0.9,
+ "held_balanced_acc": 1.0,
+ "pos_rate": 0.1,
+ "harness_held": {
+  "success": 1.0,
+  "calls": 1.0
+ }
+}

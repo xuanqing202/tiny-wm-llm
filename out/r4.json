@@ -1,0 +1,6 @@
+{
+ "random": 0.175,
+ "memory_no_novelty": 0.212,
+ "memory_with_novelty": 0.138,
+ "n_held": 80
+}

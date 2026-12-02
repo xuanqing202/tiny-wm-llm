@@ -1,0 +1,32 @@
+{
+ "rows": [
+  {
+   "name": "C_train2",
+   "balanced": 0.56,
+   "tpr": 0.169,
+   "tnr": 0.952,
+   "acc": 0.854
+  },
+  {
+   "name": "C_train3",
+   "balanced": 0.666,
+   "tpr": 0.5,
+   "tnr": 0.831,
+   "acc": 0.79
+  },
+  {
+   "name": "D_train2",
+   "balanced": 0.5,
+   "tpr": 0.0,
+   "tnr": 1.0,
+   "acc": 0.579
+  },
+  {
+   "name": "D_train3",
+   "balanced": 0.5,
+   "tpr": 0.0,
+   "tnr": 1.0,
+   "acc": 0.579
+  }
+ ]
+}

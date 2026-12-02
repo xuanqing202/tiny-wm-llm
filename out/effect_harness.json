@@ -1,0 +1,40 @@
+{
+ "effect_train_acc": 0.983,
+ "n_train": 600,
+ "seen": {
+  "random": {
+   "success": 0.287,
+   "calls": 3.59
+  },
+  "memory": {
+   "success": 1.0,
+   "calls": 1.25
+  },
+  "effect": {
+   "success": 1.0,
+   "calls": 1.0
+  },
+  "effect+memory": {
+   "success": 1.0,
+   "calls": 1.25
+  }
+ },
+ "unseen": {
+  "random": {
+   "success": 0.175,
+   "calls": 3.81
+  },
+  "memory": {
+   "success": 0.113,
+   "calls": 2.98
+  },
+  "effect": {
+   "success": 1.0,
+   "calls": 2.02
+  },
+  "effect+memory": {
+   "success": 0.525,
+   "calls": 2.4
+  }
+ }
+}

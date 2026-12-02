@@ -1,0 +1,44 @@
+{
+ "rows": [
+  {
+   "stage": "A-rules",
+   "success": 0.667,
+   "calls": 3.0
+  },
+  {
+   "stage": "default",
+   "success": 0.667,
+   "calls": 3.0
+  },
+  {
+   "stage": "B-gen1",
+   "success": 0.667,
+   "calls": 3.0
+  },
+  {
+   "stage": "B-gen2",
+   "success": 0.667,
+   "calls": 2.83
+  },
+  {
+   "stage": "B-gen3",
+   "success": 0.667,
+   "calls": 2.5
+  },
+  {
+   "stage": "B-gen4",
+   "success": 0.667,
+   "calls": 2.0
+  },
+  {
+   "stage": "B-gen5",
+   "success": 0.667,
+   "calls": 2.0
+  },
+  {
+   "stage": "B-gen6",
+   "success": 0.833,
+   "calls": 1.5
+  }
+ ]
+}

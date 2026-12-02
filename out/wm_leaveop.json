@@ -1,0 +1,83 @@
+{
+ "n": 800,
+ "positive": 80,
+ "held_out": [
+  {
+   "held_op": 0,
+   "acc": 1.0,
+   "majority": 0.9,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "held_op": 1,
+   "acc": 1.0,
+   "majority": 0.9,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "held_op": 2,
+   "acc": 1.0,
+   "majority": 0.9,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "held_op": 4,
+   "acc": 1.0,
+   "majority": 0.9,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "held_op": 6,
+   "acc": 1.0,
+   "majority": 0.9,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "held_op": 7,
+   "acc": 0.9,
+   "majority": 0.9,
+   "n_test": 100,
+   "precision": 0.5,
+   "recall": 1.0,
+   "f1": 0.667
+  },
+  {
+   "held_op": 8,
+   "acc": 1.0,
+   "majority": 0.9,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "held_op": 9,
+   "acc": 1.0,
+   "majority": 0.9,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ ],
+ "mean_acc": 0.988,
+ "mean_majority": 0.9,
+ "mean_f1": 0.958,
+ "mean_precision": 0.938,
+ "mean_recall": 1.0
+}

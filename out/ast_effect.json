@@ -1,0 +1,12 @@
+{
+ "ast": {
+  "acc": 1.0,
+  "balanced": 1.0,
+  "pos_rate": 0.667
+ },
+ "lex": {
+  "acc": 0.883,
+  "balanced": 0.825,
+  "pos_rate": 0.667
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "rows": [
+  {
+   "name": "C_editscript",
+   "acc": 0.875,
+   "balanced": 0.5,
+   "tpr": 0.0,
+   "tnr": 1.0
+  }
+ ],
+ "n_train": 4800,
+ "n_test": 1920
+}

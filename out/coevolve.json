@@ -1,0 +1,16 @@
+{
+ "round1": {
+  "success": 0.8,
+  "llm_calls": 10
+ },
+ "round2": {
+  "success": 0.8,
+  "llm_calls": 7,
+  "rule_hits": 3
+ },
+ "memory": {
+  "syntax_colon": "colon",
+  "syntax_other": "eqeq",
+  "syntax_paren": "paren"
+ }
+}

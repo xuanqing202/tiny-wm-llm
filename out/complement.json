@@ -1,0 +1,23 @@
+{
+ "wm_only": {
+  "overall": 0.5,
+  "S_structural": 0.667,
+  "N_novel": 0.0,
+  "llm_calls": 0,
+  "seconds": 0.0
+ },
+ "llm_only": {
+  "overall": 0.625,
+  "S_structural": 0.5,
+  "N_novel": 1.0,
+  "llm_calls": 16,
+  "seconds": 72.8
+ },
+ "combined": {
+  "overall": 0.75,
+  "S_structural": 0.667,
+  "N_novel": 1.0,
+  "llm_calls": 8,
+  "seconds": 36.9
+ }
+}
