@@ -126,4 +126,4 @@ Guard（怎么不崩） Guard.accept(before, after)
 
 ## License
 
-待定（建议 MIT，等你确认）。
+MIT © 2026 xuanqing202
