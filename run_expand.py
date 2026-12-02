@@ -66,8 +66,10 @@ def write_strategy(rules):
 
 
 def main():
+    import sys as _sys
+    shift = int(_sys.argv[1]) if len(_sys.argv) > 1 else 9000
     rng = random.Random(1)
-    eval_tasks = make(9000, 9240)
+    eval_tasks = make(shift, shift + 240)
 
     write_strategy({})
     importlib.invalidate_caches()
