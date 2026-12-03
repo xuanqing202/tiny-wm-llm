@@ -67,6 +67,12 @@ python run_scale_diag.py --model 1.5b
 
 所有结果写到 `out/*.json`，逐节记录在 [RESULTS.md](RESULTS.md)。
 
+**一键冒烟**（纯 CPU，不需要 GPU）：
+
+```bash
+python run_smoke.py
+```
+
 ---
 
 ## 目录

@@ -1,0 +1,27 @@
+[
+ {
+  "script": "run_frame_demo.py",
+  "exit": 0,
+  "tail": "saved C:\\Users\\1\\Documents\\Codex\\rsi-harness\\out\\frame_demo.json"
+ },
+ {
+  "script": "run_cut2.py",
+  "exit": 0,
+  "tail": "saved C:\\Users\\1\\Documents\\Codex\\rsi-harness\\out\\cut2.json"
+ },
+ {
+  "script": "run_verifier_depth.py",
+  "exit": 0,
+  "tail": "saved C:\\Users\\1\\Documents\\Codex\\rsi-harness\\out\\verifier_depth.json"
+ },
+ {
+  "script": "run_verifier_tiers.py",
+  "exit": 0,
+  "tail": "saved C:\\Users\\1\\Documents\\Codex\\rsi-harness\\out\\verifier_tiers.json"
+ },
+ {
+  "script": "run_loso.py",
+  "exit": 0,
+  "tail": "saved C:\\Users\\1\\Documents\\Codex\\rsi-harness\\out\\loso.json"
+ }
+]
