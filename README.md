@@ -102,6 +102,14 @@ Guard（怎么不崩） Guard.accept(before, after)
 
 ---
 
+## 文档
+
+- [已成立结果](已成立结果.md)：可复现的九条结论（含数字与复现命令）
+- [未成功方向-RL顿悟](未成功方向-RL顿悟.md)：五次失败与边界
+- [RESULTS.md](RESULTS.md)：逐节实验记录
+- [UNIFIED.md](UNIFIED.md)：五列接口与深线
+- [EXPLAIN.md](EXPLAIN.md)：大白话版
+
 ## 边界（重要）
 
 - 任务全是模板生成的**合成任务**，不是真实仓库；
